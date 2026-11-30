@@ -1,4 +1,5 @@
 # Geboortemaandeffect in Oranje-selecties (WK 1994 – WK 2026)
+[teaching material for sociology bachelor course 'Individuals in their social context: the micro-macro link', taught at Radboud University]
 
 Interactieve app waarmee je de geboortemaanden van spelers in de selecties van het Nederlands elftal bekijkt. Je kiest de peildatum (de KNVB gebruikte 1 augustus tot 1999 en gebruikt sindsdien 1 januari) en het geboortecohort.
 
