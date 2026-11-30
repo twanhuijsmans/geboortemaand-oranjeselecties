@@ -1,0 +1,330 @@
+toernooi,jaar,nr,positie,speler,geboortedatum,club
+WK 1994,1994,1,GK,Ed de Goey,1966-12-20,Feyenoord
+WK 1994,1994,2,DF,Frank de Boer,1970-05-15,Ajax
+WK 1994,1994,3,MF,Frank Rijkaard,1962-09-30,Ajax
+WK 1994,1994,4,DF,Ronald Koeman,1963-03-21,Barcelona
+WK 1994,1994,5,MF,Rob Witschge,1966-08-22,Feyenoord
+WK 1994,1994,6,MF,Jan Wouters,1960-07-17,PSV
+WK 1994,1994,7,FW,Marc Overmars,1973-03-29,Ajax
+WK 1994,1994,8,MF,Wim Jonk,1966-10-12,Internazionale
+WK 1994,1994,9,MF,Ronald de Boer,1970-05-15,Ajax
+WK 1994,1994,10,FW,Dennis Bergkamp,1969-05-10,Internazionale
+WK 1994,1994,11,FW,Bryan Roy,1970-02-12,Foggia
+WK 1994,1994,12,FW,John Bosman,1965-02-01,Anderlecht
+WK 1994,1994,13,GK,Edwin van der Sar,1970-10-29,Ajax
+WK 1994,1994,14,DF,Ulrich van Gobbel,1971-01-16,Feyenoord
+WK 1994,1994,15,DF,Danny Blind,1961-08-01,Ajax
+WK 1994,1994,16,DF,Arthur Numan,1969-12-14,PSV
+WK 1994,1994,17,FW,Gaston Taument,1970-10-01,Feyenoord
+WK 1994,1994,18,DF,Stan Valckx,1963-10-20,Sporting CP
+WK 1994,1994,19,FW,Peter van Vossen,1968-04-21,Ajax
+WK 1994,1994,20,MF,Aron Winter,1967-03-01,Lazio
+WK 1994,1994,21,DF,John de Wolf,1962-12-10,Feyenoord
+WK 1994,1994,22,GK,Theo Snelders,1963-12-07,Aberdeen
+EK 1996,1996,1,GK,Edwin van der Sar,1970-10-29,Ajax
+EK 1996,1996,2,DF,Michael Reiziger,1973-05-03,Ajax
+EK 1996,1996,3,DF,Danny Blind,1961-08-01,Ajax
+EK 1996,1996,4,MF,Clarence Seedorf,1976-04-01,Sampdoria
+EK 1996,1996,5,DF,Jaap Stam,1972-07-17,PSV
+EK 1996,1996,6,MF,Ronald de Boer,1970-05-15,Ajax
+EK 1996,1996,7,FW,Gaston Taument,1970-10-01,Feyenoord
+EK 1996,1996,8,MF,Edgar Davids,1973-03-13,Ajax
+EK 1996,1996,9,FW,Patrick Kluivert,1976-07-01,Ajax
+EK 1996,1996,10,FW,Dennis Bergkamp,1969-05-10,Arsenal
+EK 1996,1996,11,FW,Peter Hoekstra,1973-04-04,Ajax
+EK 1996,1996,12,MF,Aron Winter,1967-03-01,Lazio
+EK 1996,1996,13,DF,Arthur Numan,1969-12-14,PSV
+EK 1996,1996,14,MF,Richard Witschge,1969-09-20,Bordeaux
+EK 1996,1996,15,DF,Winston Bogarde,1970-10-22,Ajax
+EK 1996,1996,16,GK,Ed de Goey,1966-12-20,Feyenoord
+EK 1996,1996,17,MF,Jordi Cruyff,1974-02-09,Barcelona
+EK 1996,1996,18,DF,Johan de Kock,1964-10-25,Roda JC
+EK 1996,1996,19,FW,Youri Mulder,1969-03-23,Schalke 04
+EK 1996,1996,20,MF,Phillip Cocu,1970-10-29,PSV
+EK 1996,1996,21,GK,Ruud Hesp,1965-10-31,Roda JC
+EK 1996,1996,22,DF,John Veldman,1968-02-24,Sparta Rotterdam
+WK 1998,1998,1,GK,Edwin van der Sar,1970-10-29,Ajax
+WK 1998,1998,2,DF,Michael Reiziger,1973-05-03,Barcelona
+WK 1998,1998,3,DF,Jaap Stam,1972-07-17,PSV
+WK 1998,1998,4,DF,Frank de Boer,1970-05-15,Ajax
+WK 1998,1998,5,DF,Arthur Numan,1969-12-14,PSV
+WK 1998,1998,6,MF,Wim Jonk,1966-10-12,PSV
+WK 1998,1998,7,MF,Ronald de Boer,1970-05-15,Ajax
+WK 1998,1998,8,FW,Dennis Bergkamp,1969-05-10,Arsenal
+WK 1998,1998,9,FW,Patrick Kluivert,1976-07-01,Milan
+WK 1998,1998,10,MF,Clarence Seedorf,1976-04-01,Real Madrid
+WK 1998,1998,11,MF,Phillip Cocu,1970-10-29,PSV
+WK 1998,1998,12,MF,Boudewijn Zenden,1976-08-15,PSV
+WK 1998,1998,13,DF,André Ooijer,1974-07-11,PSV
+WK 1998,1998,14,MF,Marc Overmars,1973-03-29,Arsenal
+WK 1998,1998,15,DF,Winston Bogarde,1970-10-22,Barcelona
+WK 1998,1998,16,MF,Edgar Davids,1973-03-13,Juventus
+WK 1998,1998,17,FW,Pierre van Hooijdonk,1969-11-29,Nottingham Forest
+WK 1998,1998,18,GK,Ed de Goey,1966-12-20,Chelsea
+WK 1998,1998,19,DF,Giovanni van Bronckhorst,1975-02-05,Feyenoord
+WK 1998,1998,20,MF,Aron Winter,1967-03-01,Internazionale
+WK 1998,1998,21,FW,Jimmy Floyd Hasselbaink,1972-03-27,Leeds United
+WK 1998,1998,22,GK,Ruud Hesp,1965-10-31,Barcelona
+EK 2000,2000,1,GK,Edwin van der Sar,1970-10-29,Juventus
+EK 2000,2000,2,DF,Michael Reiziger,1973-05-03,Barcelona
+EK 2000,2000,3,DF,Jaap Stam,1972-07-17,Manchester United
+EK 2000,2000,4,DF,Frank de Boer,1970-05-15,Barcelona
+EK 2000,2000,5,MF,Boudewijn Zenden,1976-08-15,Barcelona
+EK 2000,2000,6,MF,Clarence Seedorf,1976-04-01,Internazionale
+EK 2000,2000,7,MF,Phillip Cocu,1970-10-29,Barcelona
+EK 2000,2000,8,MF,Edgar Davids,1973-03-13,Juventus
+EK 2000,2000,9,FW,Patrick Kluivert,1976-07-01,Barcelona
+EK 2000,2000,10,FW,Dennis Bergkamp,1969-05-10,Arsenal
+EK 2000,2000,11,MF,Marc Overmars,1973-03-29,Arsenal
+EK 2000,2000,12,DF,Giovanni van Bronckhorst,1975-02-05,Rangers
+EK 2000,2000,13,DF,Bert Konterman,1971-01-14,Feyenoord
+EK 2000,2000,14,FW,Peter van Vossen,1968-04-21,Feyenoord
+EK 2000,2000,15,MF,Paul Bosvelt,1970-03-26,Feyenoord
+EK 2000,2000,16,MF,Ronald de Boer,1970-05-15,Barcelona
+EK 2000,2000,17,FW,Pierre van Hooijdonk,1969-11-29,Vitesse
+EK 2000,2000,18,GK,Ed de Goey,1966-12-20,Chelsea
+EK 2000,2000,19,DF,Arthur Numan,1969-12-14,Rangers
+EK 2000,2000,20,MF,Aron Winter,1967-03-01,Ajax
+EK 2000,2000,21,FW,Roy Makaay,1975-03-09,Deportivo La Coruña
+EK 2000,2000,22,GK,Sander Westerveld,1974-10-23,Liverpool
+EK 2004,2004,1,GK,Edwin van der Sar,1970-10-29,Fulham
+EK 2004,2004,2,DF,Michael Reiziger,1973-05-03,Barcelona
+EK 2004,2004,3,DF,Jaap Stam,1972-07-17,Lazio
+EK 2004,2004,4,DF,Wilfred Bouma,1978-06-15,PSV
+EK 2004,2004,5,DF,Giovanni van Bronckhorst,1975-02-05,Barcelona
+EK 2004,2004,6,MF,Phillip Cocu,1970-10-29,Barcelona
+EK 2004,2004,7,MF,Andy van der Meyde,1979-09-30,Internazionale
+EK 2004,2004,8,MF,Edgar Davids,1973-03-13,Barcelona
+EK 2004,2004,9,FW,Patrick Kluivert,1976-07-01,Barcelona
+EK 2004,2004,10,FW,Ruud van Nistelrooy,1976-07-01,Manchester United
+EK 2004,2004,11,MF,Rafael van der Vaart,1983-02-11,Ajax
+EK 2004,2004,12,FW,Roy Makaay,1975-03-09,Bayern München
+EK 2004,2004,13,GK,Sander Westerveld,1974-10-23,Real Sociedad
+EK 2004,2004,14,MF,Wesley Sneijder,1984-06-09,Ajax
+EK 2004,2004,15,DF,Frank de Boer,1970-05-15,Rangers
+EK 2004,2004,16,MF,Marc Overmars,1973-03-29,Barcelona
+EK 2004,2004,17,FW,Pierre van Hooijdonk,1969-11-29,Fenerbahçe
+EK 2004,2004,18,DF,John Heitinga,1983-11-15,Ajax
+EK 2004,2004,19,MF,Arjen Robben,1984-01-23,PSV
+EK 2004,2004,20,MF,Clarence Seedorf,1976-04-01,Milan
+EK 2004,2004,21,MF,Paul Bosvelt,1970-03-26,Manchester City
+EK 2004,2004,22,MF,Boudewijn Zenden,1976-08-15,Middlesbrough
+EK 2004,2004,23,GK,Ronald Waterreus,1970-08-25,PSV
+WK 2006,2006,1,GK,Edwin van der Sar,1970-10-29,Manchester United
+WK 2006,2006,2,DF,Kew Jaliens,1978-09-15,AZ
+WK 2006,2006,3,DF,Khalid Boulahrouz,1981-12-28,Hamburger SV
+WK 2006,2006,4,DF,Joris Mathijsen,1980-04-05,AZ
+WK 2006,2006,5,DF,Giovanni van Bronckhorst,1975-02-05,Barcelona
+WK 2006,2006,6,MF,Denny Landzaat,1976-05-06,AZ
+WK 2006,2006,7,FW,Dirk Kuyt,1980-07-22,Feyenoord
+WK 2006,2006,8,MF,Phillip Cocu,1970-10-29,PSV
+WK 2006,2006,9,FW,Ruud van Nistelrooy,1976-07-01,Manchester United
+WK 2006,2006,10,MF,Rafael van der Vaart,1983-02-11,Hamburger SV
+WK 2006,2006,11,MF,Arjen Robben,1984-01-23,Chelsea
+WK 2006,2006,12,DF,Jan Kromkamp,1980-08-17,Liverpool
+WK 2006,2006,13,DF,André Ooijer,1974-07-11,PSV
+WK 2006,2006,14,DF,John Heitinga,1983-11-15,Ajax
+WK 2006,2006,15,DF,Tim de Cler,1978-11-08,AZ
+WK 2006,2006,16,MF,Hedwiges Maduro,1985-02-13,Ajax
+WK 2006,2006,17,FW,Robin van Persie,1983-08-06,Arsenal
+WK 2006,2006,18,MF,Mark van Bommel,1977-04-22,Barcelona
+WK 2006,2006,19,FW,Jan Vennegoor of Hesselink,1978-11-07,PSV
+WK 2006,2006,20,MF,Wesley Sneijder,1984-06-09,Ajax
+WK 2006,2006,21,FW,Ryan Babel,1986-12-19,Ajax
+WK 2006,2006,22,GK,Henk Timmer,1971-12-03,AZ
+WK 2006,2006,23,GK,Maarten Stekelenburg,1982-09-22,Ajax
+EK 2008,2008,1,GK,Edwin van der Sar,1970-10-29,Manchester United
+EK 2008,2008,2,DF,André Ooijer,1974-07-11,Blackburn Rovers
+EK 2008,2008,3,DF,John Heitinga,1983-11-15,Ajax
+EK 2008,2008,4,DF,Joris Mathijsen,1980-04-05,Hamburger SV
+EK 2008,2008,5,DF,Giovanni van Bronckhorst,1975-02-05,Feyenoord
+EK 2008,2008,6,MF,Demy de Zeeuw,1983-05-26,AZ
+EK 2008,2008,7,FW,Robin van Persie,1983-08-06,Arsenal
+EK 2008,2008,8,MF,Orlando Engelaar,1979-08-24,FC Twente
+EK 2008,2008,9,FW,Ruud van Nistelrooy,1976-07-01,Real Madrid
+EK 2008,2008,10,MF,Wesley Sneijder,1984-06-09,Real Madrid
+EK 2008,2008,11,FW,Arjen Robben,1984-01-23,Real Madrid
+EK 2008,2008,12,DF,Mario Melchiot,1976-11-04,Wigan Athletic
+EK 2008,2008,13,GK,Henk Timmer,1971-12-03,Feyenoord
+EK 2008,2008,14,DF,Wilfred Bouma,1978-06-15,Aston Villa
+EK 2008,2008,15,DF,Tim de Cler,1978-11-08,Feyenoord
+EK 2008,2008,16,GK,Maarten Stekelenburg,1982-09-22,Ajax
+EK 2008,2008,17,MF,Nigel de Jong,1984-11-30,Hamburger SV
+EK 2008,2008,18,FW,Dirk Kuyt,1980-07-22,Liverpool
+EK 2008,2008,19,FW,Klaas-Jan Huntelaar,1983-08-12,Ajax
+EK 2008,2008,20,MF,Ibrahim Afellay,1986-04-02,PSV
+EK 2008,2008,21,DF,Khalid Boulahrouz,1981-12-28,Chelsea
+EK 2008,2008,22,FW,Jan Vennegoor of Hesselink,1978-11-07,Celtic
+EK 2008,2008,23,MF,Rafael van der Vaart,1983-02-11,Hamburger SV
+WK 2010,2010,1,GK,Maarten Stekelenburg,1982-09-22,Ajax
+WK 2010,2010,2,DF,Gregory van der Wiel,1988-02-03,Ajax
+WK 2010,2010,3,DF,John Heitinga,1983-11-15,Everton
+WK 2010,2010,4,DF,Joris Mathijsen,1980-04-05,Hamburger SV
+WK 2010,2010,5,DF,Giovanni van Bronckhorst,1975-02-05,Feyenoord
+WK 2010,2010,6,MF,Mark van Bommel,1977-04-22,Bayern München
+WK 2010,2010,7,FW,Dirk Kuyt,1980-07-22,Liverpool
+WK 2010,2010,8,MF,Nigel de Jong,1984-11-30,Manchester City
+WK 2010,2010,9,FW,Robin van Persie,1983-08-06,Arsenal
+WK 2010,2010,10,MF,Wesley Sneijder,1984-06-09,Internazionale
+WK 2010,2010,11,FW,Arjen Robben,1984-01-23,Bayern München
+WK 2010,2010,12,DF,Khalid Boulahrouz,1981-12-28,VfB Stuttgart
+WK 2010,2010,13,DF,André Ooijer,1974-07-11,PSV
+WK 2010,2010,14,MF,Demy de Zeeuw,1983-05-26,Ajax
+WK 2010,2010,15,DF,Edson Braafheid,1983-04-08,Celtic
+WK 2010,2010,16,GK,Michel Vorm,1983-10-20,FC Utrecht
+WK 2010,2010,17,FW,Eljero Elia,1987-02-13,Hamburger SV
+WK 2010,2010,18,MF,Stijn Schaars,1984-01-11,AZ
+WK 2010,2010,19,FW,Ryan Babel,1986-12-19,Liverpool
+WK 2010,2010,20,MF,Ibrahim Afellay,1986-04-02,PSV
+WK 2010,2010,21,FW,Klaas-Jan Huntelaar,1983-08-12,Milan
+WK 2010,2010,22,GK,Sander Boschker,1970-10-20,FC Twente
+WK 2010,2010,23,MF,Rafael van der Vaart,1983-02-11,Real Madrid
+EK 2012,2012,1,GK,Maarten Stekelenburg,1982-09-22,Roma
+EK 2012,2012,2,DF,Gregory van der Wiel,1988-02-03,Ajax
+EK 2012,2012,3,DF,John Heitinga,1983-11-15,Everton
+EK 2012,2012,4,DF,Joris Mathijsen,1980-04-05,Málaga
+EK 2012,2012,5,DF,Wilfred Bouma,1978-06-15,PSV
+EK 2012,2012,6,MF,Mark van Bommel,1977-04-22,Milan
+EK 2012,2012,7,FW,Dirk Kuyt,1980-07-22,Liverpool
+EK 2012,2012,8,MF,Nigel de Jong,1984-11-30,Manchester City
+EK 2012,2012,9,FW,Klaas-Jan Huntelaar,1983-08-12,Schalke 04
+EK 2012,2012,10,MF,Wesley Sneijder,1984-06-09,Internazionale
+EK 2012,2012,11,FW,Arjen Robben,1984-01-23,Bayern München
+EK 2012,2012,12,GK,Michel Vorm,1983-10-20,Swansea City
+EK 2012,2012,13,DF,Ron Vlaar,1985-02-16,Feyenoord
+EK 2012,2012,14,MF,Stijn Schaars,1984-01-11,Sporting CP
+EK 2012,2012,15,DF,Jetro Willems,1994-03-30,PSV
+EK 2012,2012,16,FW,Robin van Persie,1983-08-06,Arsenal
+EK 2012,2012,17,MF,Kevin Strootman,1990-02-13,PSV
+EK 2012,2012,18,FW,Luuk de Jong,1990-08-27,FC Twente
+EK 2012,2012,19,FW,Luciano Narsingh,1990-09-13,Heerenveen
+EK 2012,2012,20,MF,Ibrahim Afellay,1986-04-02,Barcelona
+EK 2012,2012,21,DF,Khalid Boulahrouz,1981-12-28,VfB Stuttgart
+EK 2012,2012,22,GK,Tim Krul,1988-04-03,Newcastle United
+EK 2012,2012,23,MF,Rafael van der Vaart,1983-02-11,Tottenham Hotspur
+WK 2014,2014,1,GK,Jasper Cillessen,1989-04-22,Ajax
+WK 2014,2014,2,DF,Ron Vlaar,1985-02-16,Aston Villa
+WK 2014,2014,3,DF,Stefan de Vrij,1992-02-05,Feyenoord
+WK 2014,2014,4,DF,Bruno Martins Indi,1992-02-08,Feyenoord
+WK 2014,2014,5,DF,Daley Blind,1990-03-09,Ajax
+WK 2014,2014,6,MF,Nigel de Jong,1984-11-30,Milan
+WK 2014,2014,7,DF,Daryl Janmaat,1989-07-22,Feyenoord
+WK 2014,2014,8,MF,Jonathan de Guzmán,1987-09-13,Swansea City
+WK 2014,2014,9,FW,Robin van Persie,1983-08-06,Manchester United
+WK 2014,2014,10,MF,Wesley Sneijder,1984-06-09,Galatasaray
+WK 2014,2014,11,FW,Arjen Robben,1984-01-23,Bayern München
+WK 2014,2014,12,DF,Paul Verhaegh,1983-09-01,FC Augsburg
+WK 2014,2014,13,DF,Joël Veltman,1992-01-15,Ajax
+WK 2014,2014,14,DF,Terence Kongolo,1994-02-14,Feyenoord
+WK 2014,2014,15,FW,Dirk Kuyt,1980-07-22,Fenerbahçe
+WK 2014,2014,16,MF,Jordy Clasie,1991-06-27,Feyenoord
+WK 2014,2014,17,FW,Jeremain Lens,1987-11-24,Dynamo Kyiv
+WK 2014,2014,18,MF,Leroy Fer,1990-01-05,Norwich City
+WK 2014,2014,19,FW,Klaas-Jan Huntelaar,1983-08-12,Schalke 04
+WK 2014,2014,20,MF,Georginio Wijnaldum,1990-11-11,PSV
+WK 2014,2014,21,FW,Memphis Depay,1994-02-13,PSV
+WK 2014,2014,22,GK,Michel Vorm,1983-10-20,Swansea City
+WK 2014,2014,23,GK,Tim Krul,1988-04-03,Newcastle United
+EK 2020,2021,1,GK,Maarten Stekelenburg,1982-09-22,Ajax
+EK 2020,2021,2,DF,Joël Veltman,1992-01-15,Brighton & Hove Albion
+EK 2020,2021,3,DF,Matthijs de Ligt,1999-08-12,Juventus
+EK 2020,2021,4,DF,Nathan Aké,1995-02-18,Manchester City
+EK 2020,2021,5,DF,Owen Wijndal,1999-11-28,AZ
+EK 2020,2021,6,DF,Stefan de Vrij,1992-02-05,Internazionale
+EK 2020,2021,7,FW,Steven Berghuis,1991-12-19,Feyenoord
+EK 2020,2021,8,MF,Georginio Wijnaldum,1990-11-11,Liverpool
+EK 2020,2021,9,FW,Luuk de Jong,1990-08-27,Sevilla
+EK 2020,2021,10,FW,Memphis Depay,1994-02-13,Lyon
+EK 2020,2021,11,MF,Quincy Promes,1992-01-04,Spartak Moskou
+EK 2020,2021,12,DF,Patrick van Aanholt,1990-08-29,Crystal Palace
+EK 2020,2021,13,GK,Tim Krul,1988-04-03,Norwich City
+EK 2020,2021,14,MF,Davy Klaassen,1993-02-21,Ajax
+EK 2020,2021,15,MF,Marten de Roon,1991-03-29,Atalanta
+EK 2020,2021,16,MF,Ryan Gravenberch,2002-05-16,Ajax
+EK 2020,2021,17,DF,Daley Blind,1990-03-09,Ajax
+EK 2020,2021,18,FW,Donyell Malen,1999-01-19,PSV
+EK 2020,2021,19,FW,Wout Weghorst,1992-08-07,VfL Wolfsburg
+EK 2020,2021,21,MF,Frenkie de Jong,1997-05-12,Barcelona
+EK 2020,2021,22,DF,Denzel Dumfries,1996-04-18,PSV
+EK 2020,2021,23,GK,Marco Bizot,1991-03-10,AZ
+EK 2020,2021,24,MF,Teun Koopmeiners,1998-02-28,AZ
+EK 2020,2021,25,MF,Jurriën Timber,2001-06-17,Ajax
+EK 2020,2021,26,FW,Cody Gakpo,1999-05-07,PSV
+WK 2022,2022,1,GK,Remko Pasveer,1983-11-08,Ajax
+WK 2022,2022,2,DF,Jurriën Timber,2001-06-17,Ajax
+WK 2022,2022,3,DF,Matthijs de Ligt,1999-08-12,Bayern München
+WK 2022,2022,4,DF,Virgil van Dijk,1991-07-08,Liverpool
+WK 2022,2022,5,DF,Nathan Aké,1995-02-18,Manchester City
+WK 2022,2022,6,DF,Stefan de Vrij,1992-02-05,Internazionale
+WK 2022,2022,7,FW,Steven Bergwijn,1997-10-08,Ajax
+WK 2022,2022,8,FW,Cody Gakpo,1999-05-07,PSV
+WK 2022,2022,9,FW,Luuk de Jong,1990-08-27,PSV
+WK 2022,2022,10,FW,Memphis Depay,1994-02-13,Barcelona
+WK 2022,2022,11,MF,Steven Berghuis,1991-12-19,Ajax
+WK 2022,2022,12,FW,Noa Lang,1999-06-17,Club Brugge
+WK 2022,2022,13,GK,Justin Bijlow,1998-01-22,Feyenoord
+WK 2022,2022,14,MF,Davy Klaassen,1993-02-21,Ajax
+WK 2022,2022,15,MF,Marten de Roon,1991-03-29,Atalanta
+WK 2022,2022,16,DF,Tyrell Malacia,1999-08-17,Manchester United
+WK 2022,2022,17,DF,Daley Blind,1990-03-09,Ajax
+WK 2022,2022,18,FW,Vincent Janssen,1994-06-15,Antwerp
+WK 2022,2022,19,FW,Wout Weghorst,1992-08-07,Beşiktaş
+WK 2022,2022,20,MF,Teun Koopmeiners,1998-02-28,Atalanta
+WK 2022,2022,21,MF,Frenkie de Jong,1997-05-12,Barcelona
+WK 2022,2022,22,DF,Denzel Dumfries,1996-04-18,Internazionale
+WK 2022,2022,23,GK,Andries Noppert,1994-04-07,Heerenveen
+WK 2022,2022,24,MF,Kenneth Taylor,2002-05-16,Ajax
+WK 2022,2022,25,MF,Xavi Simons,2003-04-21,PSV
+WK 2022,2022,26,DF,Jeremie Frimpong,2000-12-10,Bayer Leverkusen
+EK 2024,2024,1,GK,Bart Verbruggen,2002-08-18,Brighton & Hove Albion
+EK 2024,2024,2,DF,Lutsharel Geertruida,2000-07-18,Feyenoord
+EK 2024,2024,3,DF,Matthijs de Ligt,1999-08-12,Bayern München
+EK 2024,2024,4,DF,Virgil van Dijk,1991-07-08,Liverpool
+EK 2024,2024,5,DF,Nathan Aké,1995-02-18,Manchester City
+EK 2024,2024,6,DF,Stefan de Vrij,1992-02-05,Internazionale
+EK 2024,2024,7,MF,Xavi Simons,2003-04-21,RB Leipzig
+EK 2024,2024,8,MF,Georginio Wijnaldum,1990-11-11,Al-Ettifaq
+EK 2024,2024,9,FW,Wout Weghorst,1992-08-07,TSG Hoffenheim
+EK 2024,2024,10,FW,Memphis Depay,1994-02-13,Atlético Madrid
+EK 2024,2024,11,FW,Cody Gakpo,1999-05-07,Liverpool
+EK 2024,2024,12,MF,Jeremie Frimpong,2000-12-10,Bayer Leverkusen
+EK 2024,2024,13,GK,Justin Bijlow,1998-01-22,Feyenoord
+EK 2024,2024,14,MF,Tijjani Reijnders,1998-07-29,Milan
+EK 2024,2024,15,DF,Micky van de Ven,2001-04-19,Tottenham Hotspur
+EK 2024,2024,16,MF,Joey Veerman,1998-11-19,PSV
+EK 2024,2024,17,DF,Daley Blind,1990-03-09,Girona
+EK 2024,2024,18,FW,Donyell Malen,1999-01-19,Borussia Dortmund
+EK 2024,2024,19,FW,Brian Brobbey,2002-02-01,Ajax
+EK 2024,2024,20,DF,Ian Maatsen,2002-03-10,Borussia Dortmund
+EK 2024,2024,21,FW,Joshua Zirkzee,2001-05-22,Bologna
+EK 2024,2024,22,DF,Denzel Dumfries,1996-04-18,Internazionale
+EK 2024,2024,23,GK,Mark Flekken,1993-06-13,Brentford
+EK 2024,2024,24,MF,Jerdy Schouten,1997-01-12,PSV
+EK 2024,2024,25,FW,Steven Bergwijn,1997-10-08,Ajax
+EK 2024,2024,26,MF,Ryan Gravenberch,2002-05-16,Liverpool
+WK 2026,2026,1,GK,Bart Verbruggen,2002-08-18,Brighton & Hove Albion
+WK 2026,2026,2,DF,Lutsharel Geertruida,2000-07-18,Sunderland
+WK 2026,2026,3,MF,Marten de Roon,1991-03-29,Atalanta
+WK 2026,2026,4,DF,Virgil van Dijk,1991-07-08,Liverpool
+WK 2026,2026,5,DF,Nathan Aké,1995-02-18,Manchester City
+WK 2026,2026,6,DF,Jan Paul van Hecke,2000-06-08,Brighton & Hove Albion
+WK 2026,2026,7,MF,Justin Kluivert,1999-05-05,Bournemouth
+WK 2026,2026,8,MF,Ryan Gravenberch,2002-05-16,Liverpool
+WK 2026,2026,9,FW,Wout Weghorst,1992-08-07,Ajax
+WK 2026,2026,10,FW,Memphis Depay,1994-02-13,Corinthians
+WK 2026,2026,11,FW,Cody Gakpo,1999-05-07,Liverpool
+WK 2026,2026,12,DF,Mats Wieffer,1999-11-16,Brighton & Hove Albion
+WK 2026,2026,13,GK,Robin Roefs,2003-01-17,Sunderland
+WK 2026,2026,14,MF,Tijjani Reijnders,1998-07-29,Manchester City
+WK 2026,2026,15,DF,Micky van de Ven,2001-04-19,Tottenham Hotspur
+WK 2026,2026,16,MF,Guus Til,1997-12-22,PSV
+WK 2026,2026,17,FW,Noa Lang,1999-06-17,Galatasaray
+WK 2026,2026,18,FW,Donyell Malen,1999-01-19,Roma
+WK 2026,2026,19,FW,Brian Brobbey,2002-02-01,Sunderland
+WK 2026,2026,20,MF,Teun Koopmeiners,1998-02-28,Juventus
+WK 2026,2026,21,MF,Frenkie de Jong,1997-05-12,Barcelona
+WK 2026,2026,22,DF,Denzel Dumfries,1996-04-18,Internazionale
+WK 2026,2026,23,GK,Mark Flekken,1993-06-13,Bayer Leverkusen
+WK 2026,2026,24,FW,Crysencio Summerville,2001-10-30,West Ham United
+WK 2026,2026,25,DF,Jorrel Hato,2006-03-07,Chelsea
+WK 2026,2026,26,MF,Quinten Timber,2001-06-17,Marseille
