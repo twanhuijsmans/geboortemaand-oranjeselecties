@@ -71,8 +71,7 @@ ui <- fluidPage(
                    choices = c("Percentage binnen cohort" = "pct", "Aantal" = "n"),
                    selected = "pct"),
       hr(),
-      helpText("Bron: definitieve selecties volgens de Wikipedia-squadlijsten.",
-               "Het WK 2002 ontbreekt, omdat Oranje zich niet plaatste.")
+      helpText("Bron: definitieve selecties volgens de Wikipedia-squadlijsten")
     ),
     mainPanel(
       plotOutput("grafiek", height = "460px"),
